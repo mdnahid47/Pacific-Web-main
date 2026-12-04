@@ -906,7 +906,7 @@ io.on('connection', (socket) => {
 
     await initializeDatabase();
 
-    // ✅ Use server.listen (NOT app.listen)
+    
     server.listen(PORT, '0.0.0.0', () => {
       console.log(`🚀 Server running on port ${PORT}`);
       console.log(`📡 Listening on: 0.0.0.0:${PORT}`);
