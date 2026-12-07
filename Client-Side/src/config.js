@@ -14,7 +14,7 @@ export const getConfig = () => {
     apiUrl = envUrl;
   } else if (isProduction) {
     // production railway url
-    apiUrl = 'https://pacific-web-main-production.up.railway.app/api';
+    apiUrl = 'https://pacific-web-main.onrender.com/api';
   } else {
     // development localhost URL
     apiUrl = 'http://localhost:5001/api';
